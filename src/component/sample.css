@@ -1,0 +1,34 @@
+body{
+    margin: 0px;
+    background-color: green;
+    font-style: sans-serif;
+
+}
+.container{
+    
+    width: 350px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    
+}
+
+
+.input-section input{
+    border-radius: 5px ;
+    border: 1px solid silver;
+    width: 100%;
+    box-sizing: border-box;
+}
+ul{
+    background-color: #fff;
+    min-height: 200px;
+    padding: 10px;
+    text-align: left;
+}
+
+ul li{
+    list-style: none;
+}
